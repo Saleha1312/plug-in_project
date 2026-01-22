@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Realtime Data Extractor",
+  "version": "1.0",
+  "description": "Extract real-time data from active tab",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": ["activeTab", "scripting"]
+}
